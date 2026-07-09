@@ -1,0 +1,11 @@
+
+*.exe
+*.msi
+*.bat
+*.cmd
+*.ps1
+*.sh
+*.vbs
+*.bin
+*.dll
+*.sys
